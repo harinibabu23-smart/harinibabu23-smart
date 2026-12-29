@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="presentation">
+  <defs>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#w2)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,44 C200,82 400,6 600,44 C800,82 1000,6 1200,44 L1200,90 L0,90 Z;
+              M0,44 C200,6 400,82 600,44 C800,6 1000,82 1200,44 L1200,90 L0,90 Z;
+              M0,44 C200,82 400,6 600,44 C800,82 1000,6 1200,44 L1200,90 L0,90 Z" />
+  </path>
+  <path fill="url(#w1)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,56 C240,18 420,88 640,52 C860,16 1040,84 1200,56 L1200,90 L0,90 Z;
+              M0,56 C240,86 420,20 640,58 C860,88 1040,22 1200,56 L1200,90 L0,90 Z;
+              M0,56 C240,18 420,88 640,52 C860,16 1040,84 1200,56 L1200,90 L0,90 Z" />
+  </path>
+</svg>
