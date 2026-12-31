@@ -63,6 +63,7 @@ I turn messy data into clear, verifiable decisions using **SQL**, **Python**, **
 
 | Project | What It Does | Verified Benchmark |
 |---|---|---|
+| [**DataDoctor**](https://github.com/harinibabu23-smart/datadoctor) | Zero-dependency universal dataset health, anomaly, PII & ML target-leakage auditor (CSV/TSV/JSON/NDJSON/XLSX) + interactive HTML report & safe `--fix` cleaner | `0` deps · `2.25 ms` audit · `55.1 → 67.8` auto-fix · `12` defect classes |
 | [**KeyPrint**](https://github.com/harinibabu23-smart/keyprint) | Zero-content keystroke biometric & cognitive-state engine (Mahalanobis + Isolation Forest + 2D PCA trust contour + z-score explanations) | `0.9472 ROC-AUC` · `11.67% EER` · `100%` bot catch · `10.75 ms` latency |
 | [**ReviewGraph**](https://github.com/harinibabu23-smart/reviewgraph) | LangGraph multi-agent code reviewer & PR assistant combining Ruff, Bandit, CWE AST checks & diff-verified inline PR comments | `10/10` OSS bug-fix patterns · `100% F1` · `100%` line ±1 · `4.26 ms` avg |
 
