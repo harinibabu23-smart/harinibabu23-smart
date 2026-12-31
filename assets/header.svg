@@ -150,9 +150,9 @@
     <circle class="dot dot-5" cx="1142" cy="56" r="4.2" fill="#6ee7b7" filter="url(#glow)" />
 
     <!-- Top status badge -->
-    <rect class="badge-rect" x="58" y="42" width="176" height="24" rx="12" />
+    <rect class="badge-rect" x="58" y="42" width="256" height="24" rx="12" />
     <circle cx="72" cy="54" r="3.5" fill="#10b981" class="dot" />
-    <text class="badge-text" x="84" y="58">DATA &amp; AI PORTFOLIO</text>
+    <text class="badge-text" x="84" y="58">OPEN TO WORK · DATA ANALYST</text>
 
     <!-- Main typography -->
     <text class="title" x="58" y="124" fill="url(#titleGrad)">Harini Sakhana GK</text>
